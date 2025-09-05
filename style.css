@@ -1,0 +1,34 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgba(181, 228, 26, 0.605);
+}
+#parent{
+    height:100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#clock{
+    height: 500px;
+    width: 500px;
+    background: url("clock.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#hour,#second,#minute{
+
+    position: absolute;
+
+}
+
